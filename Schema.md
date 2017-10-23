@@ -17,7 +17,6 @@
   id          :integer          not null, primary key
   title       :string           not null
   owner_id    :integer          not null, foreign key, indexed
-  description :text             not null
   created_at  :datetime         not null
   updated_at  :datetime         not null
 ```
@@ -28,6 +27,7 @@
   id          :integer          not null, primary key
   name        :string           not null
   chatroom_id :integer          not null, foreign key, indexed
+  description :text             not null
   created_at  :datetime         not null
   updated_at  :datetime         not null
 ```
@@ -45,7 +45,7 @@
 ## messages
 ```
   id         :integer          not null, primary key
-  body       :string           not null
+  body       :text             not null
   owner_id   :integer          not null, foreign key, indexed
   channel_id :integer          not null, foreign key, indexed
   created_at :datetime         not null
