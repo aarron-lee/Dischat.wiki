@@ -53,7 +53,7 @@
 ```
 * ```owner_id``` references ```users```
 * ```channel_id``` references ```channels```
-## Table name: friends
+## friends
 ```
   id               :integer          not null, primary key
   user_id          :integer          not null, foreign key, indexed
