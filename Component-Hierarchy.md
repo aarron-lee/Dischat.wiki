@@ -22,3 +22,28 @@ Note: All components will be in MainPage
   * Email Input
   * Username Input
   * Password
+
+## Chatrooms
+
+* Chatrooms container
+  * Chatroom List
+    * Chatroom List items
+
+## Channels
+* Channels Container
+  * Channel list
+    * Channel List Items
+  * Current User Info
+## Messages
+* Messages Container
+  * Messages List
+    * Message List Item
+      * Message body
+      * Profile pic
+      * created_at
+  * Message Form
+    * input for message body, submit
+    * add Picture, Stickers button
+## Member List
+* Members List
+   * Members List Items
