@@ -8,4 +8,4 @@
 
 ## FriendList / Direct Message View
 
-![Friendlist and DM](https://raw.githubusercontent.com/aclee91/Dischat/master/documentation/friends.png)
+![Friendlist and DM](https://raw.githubusercontent.com/aclee91/Dischat/master/documentation/friendlist.png)
