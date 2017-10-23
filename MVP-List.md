@@ -23,13 +23,13 @@ The Minimium Viable Product Features are:
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-## 7. Image Uploading
-* Users can embed images into their messages
+## 7. Stickers / Emoji
+* Users can add stickers to their messages
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-## 8. Stickers / Emoji
-* Users can add stickers to their messages
+## 8. Image Uploading
+* Users can embed images into their messages
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
