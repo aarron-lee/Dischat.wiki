@@ -83,7 +83,7 @@
 	}
 
 	session:{
-		current_user:{ id: 5 }
+		currentUserId: 1,
 	}
 
 
