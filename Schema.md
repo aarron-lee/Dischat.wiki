@@ -1,7 +1,7 @@
 
-# Schema Information
+# Database Schema
 
-## Table name: users
+## users
 ```
   id              :integer          not null, primary key
   email_address   :string           not null, unique, indexed
@@ -12,7 +12,7 @@
   updated_at      :datetime         not null
 ```
 
-## Table name: chatrooms
+## chatrooms
 ```
   id          :integer          not null, primary key
   title       :string           not null
@@ -23,7 +23,7 @@
 ```
 * ```owner_id``` references ```users```
 
-## Table name: channels
+## channels
 ```
   id          :integer          not null, primary key
   name        :string           not null
@@ -32,7 +32,7 @@
   updated_at  :datetime         not null
 ```
 * ```chatroom_id``` references ```chatrooms```
-## Table name: members
+## members
 ```
   id          :integer          not null, primary key
   chatroom_id :integer          not null, foreign key, indexed
@@ -42,7 +42,7 @@
 ```
 * ```user_id``` references ```users```
 * ```chatroom_id``` references ```chatrooms```
-## Table name: messages
+## messages
 ```
   id         :integer          not null, primary key
   body       :string           not null
@@ -63,7 +63,7 @@
   updated_at       :datetime         not null
 ```
 * ```user_id``` and ```friend_id``` both reference ```users```
-## Table name: private_messages
+## private_messages
 ```
   id         :integer          not null, primary key
   user_from  :integer          not null, foreign key, indexed
