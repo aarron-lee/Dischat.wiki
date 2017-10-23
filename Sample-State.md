@@ -74,7 +74,9 @@
 		}
 
 	}
-	
+	errors{
+                session: []
+        }
 	ui{
 		modal: false,
 		current_channel: 3
