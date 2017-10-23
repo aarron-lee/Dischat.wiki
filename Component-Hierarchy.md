@@ -46,4 +46,13 @@ Note: All components will be in MainPage
     * add Picture, Stickers button
 ## Member List
 * Members List
-   * Members List Items
+   * User List Items
+
+## Friend List
+* Friend List
+  * User List Items
+
+## Private Messages
+* Private Messages
+  * PrivateMessagesContainer
+    * Message List Item
