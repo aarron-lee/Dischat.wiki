@@ -24,7 +24,7 @@ The Minimium Viable Product Features are:
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ## 7. Stickers / Emoji
-* Users can add stickers to their messages
+* Users can add stickers as a message
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
