@@ -92,4 +92,3 @@
   created_at       :datetime         not null
   updated_at       :datetime         not null
 ```
-* ```user_from``` and ```user_to``` both reference ```users```
