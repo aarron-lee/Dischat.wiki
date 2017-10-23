@@ -42,3 +42,19 @@
 * ``` GET /api/private_messages/:friend_id ``` - gets all messages from logged in user to friend
 * ``` POST /api/private_messages/:friend_id ``` - creates a message to friend
 * ``` DELETE /api/private_messages/:message_id ``` - deletes a message
+
+
+## Frontend Routes
+
+* ``` /login ```
+* ``` /signup ```
+* ``` /chatrooms ```
+* ``` /chatrooms/:chatroom_id ```
+* ``` /chatrooms/:chatroom_id/channels ```
+* ``` /chatrooms/:chatroom_id/channels/:channel_id ```
+* ``` /chatrooms/:chatroom_id/channels/:channel_id/messages ```
+* ``` /chatrooms/:chatroom_id/channels/:channel_id/messages/new ```
+* ``` /chatrooms/:chatroom_id/members ```
+* ``` /friends/ ```
+* ``` /friends/:friend_id ```
+* ``` /friends/:friend_id/private_messages```
