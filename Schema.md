@@ -8,11 +8,10 @@
   username        :string           not null, unique, indexed
   password_digest :string           not null
   session_token   :string           not null, unique
-  image_url       :string           not null
   created_at      :datetime         not null
   updated_at      :datetime         not null
 ```
-
+Note: email_address is used to login, username is for to display in chatrooms
 ## chatrooms
 ```
   id          :integer          not null, primary key
