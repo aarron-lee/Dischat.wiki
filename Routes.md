@@ -30,13 +30,13 @@
 ### messages
 * ``` POST /api/messages/channel/:channel_id ``` - create message in a channel
 * ``` PATCH /api/messages/:message_id ``` - update message
-* ``` DELETE /api/messages/:message_id `` - delete message
+* ``` DELETE /api/messages/:message_id ``` - delete message
 
 ### friends
 * ``` GET /api/friends ``` - gets users that are friends of logged in user
 * ``` GET /api/friends?pending=false ``` - gets users that are not friends, but have been sent a friend request
 * ``` POST /api/friends/:friend_id ``` - creates a friend request to a user
-* ``` POST /api/friends/approve/:id `` - approves a friend request
+* ``` POST /api/friends/approve/:id ``` - approves a friend request
 
 ### private_messages
 * ``` GET /api/private_messages/:friend_id ``` - gets all messages from logged in user to friend
