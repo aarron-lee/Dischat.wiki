@@ -11,7 +11,7 @@
   created_at      :datetime         not null
   updated_at      :datetime         not null
 ```
-Note: email_address is used to login, username is for to display in chatrooms
+**Note:** ``` email_address``` is used to login, ```username``` is for to display in chatrooms
 ## chatrooms
 ```
   id          :integer          not null, primary key
