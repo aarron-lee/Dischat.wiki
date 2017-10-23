@@ -1,3 +1,3 @@
 ##Session Form
 
-![Session Form Wireframe](Dischat/documentation/session-form.png)
+![Session Form Wireframe](../../documentation/session-form.png)
