@@ -4,9 +4,9 @@ Welcome to the Dischat wiki!
 
 Link to Dischat Heroku: (will be put here later)
 
-* MVP-list
-* Wireframes
-* Component Hierarchy
-* Sample State
-* Routes
-* Schema
+* [MVP-list](../MVP-List)
+* [Wireframes](../Wireframes)
+* [Component Hierarchy](../Component-Hierarchy)
+* [Sample State](../Sample-State)
+* [Routes](../Routes)
+* [Schema](../Schema)
