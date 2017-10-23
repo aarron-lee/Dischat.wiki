@@ -1,5 +1,4 @@
-```
-{
+```{
 	entities:{
 		users: {
 			1: { id : 1, // logged in user 
@@ -66,7 +65,11 @@
 		}
 		private_messages:{
 			1: { 
-			     id: 1, user_from_id, user_to_id, timestamps, body }
+			     id: 1,
+			     user_from_id: 1,
+			     user_to_id: 2,
+			     created_at: "XX:XX:XX 10/1/2017",
+			     body: "How's everything going?" }
 		}
 
 	}
