@@ -75,3 +75,21 @@
   updated_at :datetime         not null
 ```
 * ```user_from``` and ```user_to``` both reference ```users```
+
+## sticker_packs
+```
+  id         :integer          not null, primary key
+  name       :string           not null
+  created_at :datetime         not null
+  updated_at :datetime         not null
+```
+## stickers
+```
+  id               :integer          not null, primary key
+  sticker_pack_id  :integer          not null, foreign key, indexed
+  image_url        :text             not null
+  name             :string           not null
+  created_at       :datetime         not null
+  updated_at       :datetime         not null
+```
+* ```user_from``` and ```user_to``` both reference ```users```
