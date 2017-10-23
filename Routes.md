@@ -36,7 +36,7 @@
 * ``` GET /api/friends ``` - gets users that are friends of logged in user
 * ``` GET /api/friends?pending=false ``` - gets users that are not friends, but have been sent a friend request
 * ``` POST /api/friends/:friend_id ``` - creates a friend request to a user
-* ``` POST /api/friends/approve/:id ``` - approves a friend request
+* ``` PATCH /api/friends/approve/:id ``` - approves a friend request
 
 ### private_messages
 * ``` GET /api/private_messages/:friend_id ``` - gets all messages from logged in user to friend
