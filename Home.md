@@ -2,7 +2,7 @@ Welcome to the Dischat wiki!
 
 # Dischat Proposal
 
-Link to Dischat Heroku: (will be put here later)
+Link to Dischat Heroku: https://dis-chat.herokuapp.com/#/login
 
 * [MVP-list](./MVP-List)
 * [Wireframes](./Wireframes)
