@@ -8,6 +8,7 @@
 ### users
 * ``` GET /api/users/:id``` - gets user info for id provided
 * ``` POST /api/users ``` - sign up
+* ``` GET /api/users/chatrooms/``` - gets chatrooms that user is member of
 
 ### session
 * ``` POST /api/session``` - log in
