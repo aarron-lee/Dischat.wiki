@@ -16,7 +16,6 @@
 ```
   id          :integer          not null, primary key
   title       :string           not null
-  image_url   :string           not null
   owner_id    :integer          not null, foreign key, indexed
   created_at  :datetime         not null
   updated_at  :datetime         not null
@@ -28,7 +27,7 @@
   id          :integer          not null, primary key
   name        :string           not null
   chatroom_id :integer          not null, foreign key, indexed
-  description :text             not null
+  description :text             
   created_at  :datetime         not null
   updated_at  :datetime         not null
 ```
