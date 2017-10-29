@@ -53,16 +53,6 @@
 ```
 * ```owner_id``` references ```users```
 * ```channel_id``` references ```channels```
-## friends
-```
-  id               :integer          not null, primary key
-  user_id          :integer          not null, foreign key, indexed
-  friend_id        :integer          not null, foreign key, indexed
-  pending_status   :boolean          not null
-  created_at       :datetime         not null
-  updated_at       :datetime         not null
-```
-* ```user_id``` and ```friend_id``` both reference ```users```
 ## private_messages
 ```
   id         :integer          not null, primary key
@@ -90,3 +80,13 @@
   created_at       :datetime         not null
   updated_at       :datetime         not null
 ```
+## friends
+```
+  id               :integer          not null, primary key
+  user_id          :integer          not null, foreign key, indexed
+  friend_id        :integer          not null, foreign key, indexed
+  pending_status   :boolean          not null
+  created_at       :datetime         not null
+  updated_at       :datetime         not null
+```
+* ```user_id``` and ```friend_id``` both reference ```users```
