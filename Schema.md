@@ -46,12 +46,12 @@
 ```
   id         :integer          not null, primary key
   body       :text             not null
-  owner_id   :integer          not null, foreign key, indexed
+  author_id   :integer          not null, foreign key, indexed
   channel_id :integer          not null, foreign key, indexed
   created_at :datetime         not null
   updated_at :datetime         not null
 ```
-* ```owner_id``` references ```users```
+* ```author_id``` references ```users```
 * ```channel_id``` references ```channels```
 ## private_messages
 ```
