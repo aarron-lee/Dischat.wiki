@@ -29,7 +29,7 @@
 * ``` GET /api/channels/:channel_id/messages``` - gets messages for a channel
 
 ### messages
-* ``` POST /api/messages/channel/:channel_id ``` - create message in a channel
+* ``` POST /api/messages/ ``` - create message
 * ``` PATCH /api/messages/:message_id ``` - update message
 * ``` DELETE /api/messages/:message_id ``` - delete message
 
