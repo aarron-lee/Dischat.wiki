@@ -14,7 +14,7 @@ The Minimium Viable Product Features are:
 * Adequate and appropriate seeds to demonstrate the feature
 ## 5. Chatrooms and Channels
 * Users can subscribe to multiple chatrooms, which will each have many different channels where messages can be posted
-* Users of a chatroom can add and delete channels to a chatroom
+* Users of a chatroom can add channels to a chatroom
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
